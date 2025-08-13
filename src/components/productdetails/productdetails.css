@@ -1,0 +1,13 @@
+.item {
+  width: 300px;
+  box-sizing: border-box;
+  height: 500px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: auto;
+}
+.item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.5);
+  cursor: pointer;
+}

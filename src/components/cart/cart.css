@@ -1,0 +1,9 @@
+.item {
+  width: 300px;
+  box-sizing: border-box;
+  height: 450px;
+  border-radius: 10px;
+  transition: transform 0.2s, box-shadow 0.2s;
+  margin: auto;
+  
+}
